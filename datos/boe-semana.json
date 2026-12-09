@@ -1,8 +1,18 @@
 {
-  "generado": "2026-12-08T19:26:21Z",
-  "rango_inicio": "2026-12-01",
-  "rango_fin": "2026-12-08",
-  "total": 0,
+  "generado": "2026-12-09T22:15:30Z",
+  "rango_inicio": "2026-12-02",
+  "rango_fin": "2026-12-09",
+  "total": 1,
   "errores": [],
-  "items": []
+  "items": [
+    {
+      "id": "BOE-B-2026-40352",
+      "titulo": "Anuncio de la Delegación del Gobierno en Castilla y León por el que se convoca para el levantamiento de actas previas a la ocupación de bienes y derechos afectados por la instalación fotovoltaica San Lorenzo B, de 39,288 MW de potencia instalada, para su hibridación con el parque eólico existente San Lorenzo B, de 39,375 MW, y para una parte de su infraestructura de evacuación, en los términos municipales de Castromonte, Peñaflor de Hornija y Torrelobatón en la provincia de Valladolid.",
+      "link": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40352",
+      "seccion": "Seccion V - Anuncios",
+      "tema": "BATERIAS",
+      "fecha_publicacion": "2026-12-09",
+      "descripcion": "V. Anuncios. - B. Otros anuncios oficiales - MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA - Referencia: BOE-B-2026-40352 - KBytes: 229 - Páginas: 2"
+    }
+  ]
 }

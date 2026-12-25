@@ -1,21 +1,8 @@
 {
-  "generado": "2026-12-24T14:47:03Z",
-  "rango_inicio": "2026-12-17",
-  "rango_fin": "2026-12-24",
+  "generado": "2026-12-25T14:38:37Z",
+  "rango_inicio": "2026-12-18",
+  "rango_fin": "2026-12-25",
   "total": 0,
-  "errores": [
-    {
-      "feed": "https://www.boe.es/rss/boe.php?s=1",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "feed": "https://www.boe.es/rss/boe.php?s=3",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "feed": "https://www.boe.es/rss/boe.php?s=5",
-      "error": "<urlopen error timed out>"
-    }
-  ],
+  "errores": [],
   "items": []
 }
